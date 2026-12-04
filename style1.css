@@ -120,14 +120,14 @@ footer p {
 
 body {
     font-family: 'Poppins', sans-serif;
-    background-image: url(monde.jpeg);
+    background-image: url(images/monde.jpeg);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
     min-height: 100vh;
 }
 #me {
-    background-image: url(leopard.jpeg);
+    background-image: url(images/leopard.jpeg);
     background-repeat: repeat;
     background-size: 300px; 
     display: flex;
@@ -640,7 +640,7 @@ footer {
     padding: 0;
     margin: 0;
     color: #4a2535;
-    background-image: url(flower.jpeg);
+    background-image: url(images/flower.jpeg);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -866,7 +866,7 @@ footer {
     flex-direction: column;
     margin: 0;
     color: #4a2535;
-    background-image: url(flower.jpeg);
+    background-image: url(images/flower.jpeg);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
