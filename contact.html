@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Molka</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style1.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body id="contact-page">
+
+    <header class="contact-header">
+        <h2 class="contact-logo">Molka's Portfolio</h2>
+
+        <nav class="contact-nav">
+            <a href="index.html">Home</a>
+            <a href="aboutmee.html">About Me</a>
+            <a href="competnce.html">Competence</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html" class="contact-current">Contact</a>
+        </nav>
+    </header>
+
+    <main class="contact-main">
+        <h1 class="contact-title">Contact Me</h1>
+        <p class="contact-intro">Feel free to send me a message!</p>
+
+        <div class="contact-layout">
+            <form class="contact-form" id="contact-form">
+                <label for="contact-nom">Nom</label>
+                <input type="text" id="contact-nom" name="nom" placeholder="Your name" required>
+                <small class="contact-error" id="contact-nom-error"></small>
+
+                <label for="contact-prenom">Prénom</label>
+                <input type="text" id="contact-prenom" name="prenom" placeholder="Your first name" required>
+                <small class="contact-error" id="contact-prenom-error"></small>
+
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" name="email" placeholder="Your email" required>
+                <small class="contact-error" id="contact-email-error"></small>
+
+                <label for="contact-objet">Objet</label>
+                <select id="contact-objet" name="objet" required>
+                    <option value="">Choose a subject</option>
+                    <option value="Information">Information</option>
+                    <option value="Project">Project</option>
+                    <option value="Internship">Internship</option>
+                    <option value="Other">Other</option>
+                </select>
+                <small class="contact-error" id="contact-objet-error"></small>
+
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="5"
+                          placeholder="Write your message..." required></textarea>
+                <small class="contact-error" id="contact-message-error"></small>
+
+                <button class="contact-send" type="submit">Send</button>
+                <p class="contact-success" id="contact-success" role="status" aria-live="polite"></p>
+            </form>
+
+            <section class="contact-details">
+                <h2>My Contact Details</h2>
+                <p><strong>Email:</strong><br>
+                    <a href="https://mail.google.com/mail/u/0/#inbox">molkac75@gmail.com</a>
+                </p>
+                <p><strong>City:</strong><br>Sousse, Tunisia</p>
+                <p><strong>Instagram:</strong><br>
+                    <a href="https://www.instagram.com/chaabenemolka/" target="_blank" rel="noopener noreferrer">My Instagram</a>
+                </p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="contact-footer">
+        <p>&copy; 2026 Molka Chaabene. All rights reserved.</p>
+        <a href="#contact-page">Back to top ↑</a>
+    </footer>
+
+</body>
+</html>
